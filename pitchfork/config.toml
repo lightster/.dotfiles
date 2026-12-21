@@ -1,0 +1,6 @@
+#:schema https://pitchfork.jdx.dev/schema.json
+
+# The supervisor keeps the environment of whichever shell started it first, so
+# daemons resolve their tools and env from their own project's mise config.
+[settings.general]
+mise = true

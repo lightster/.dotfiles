@@ -5,7 +5,7 @@ set -euo pipefail
 DOTFILES="${MISE_PROJECT_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"
 source "$DOTFILES/config/env.sh"
 
-mkdir -p ~/.tmp ~/.gnupg ~/.claude ~/.config/zellij ~/.config/mise/conf.d
+mkdir -p ~/.tmp ~/.gnupg ~/.claude ~/.config/zellij ~/.config/mise/conf.d ~/.config/pitchfork
 
 ln -sfn "$DOTFILES"/git/gitconfig ~/.gitconfig
 ln -sfn "$DOTFILES"/macos/psqlrc ~/.psqlrc
@@ -17,6 +17,7 @@ ln -sfn "$DOTFILES"/zellij/layouts ~/.config/zellij/layouts
 ln -sfn "$DOTFILES"/nvim ~/.config/nvim
 ln -sfn "$DOTFILES"/mise/global.toml ~/.config/mise/config.toml
 ln -sfn "$DOTFILES"/mise/try-me.toml ~/.config/mise/conf.d/try-me.toml
+ln -sfn "$DOTFILES"/pitchfork/config.toml ~/.config/pitchfork/config.toml
 ln -sfn "$DOTFILES"/zshrc ~/.zshrc
 ln -sfn "$DOTFILES"/claude/settings.json ~/.claude/settings.json
 ln -sfn "$DOTFILES"/claude/CLAUDE.md ~/.claude/CLAUDE.md
