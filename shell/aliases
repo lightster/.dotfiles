@@ -1,5 +1,3 @@
-alias cd='echo "💜 💙 💚 " ; cd'
-
 ls --color=auto &>/dev/null
 if [ $? -eq 0 ]; then
     alias ls='ls -GF --color=auto'
