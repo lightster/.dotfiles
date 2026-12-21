@@ -4,6 +4,8 @@ export GIT_EDITOR="nvim"
 export HOMEBREW_CASK_OPTS="--appdir=/Applications"
 export HISTCONTROL=ignorespace
 export HISTTIMEFORMAT="%Y-%m-%dT%H:%M:%S "
+export KUBECONFIG=~/.kube/rift.yaml:~/.kube/config
+export SOPS_AGE_KEY_FILE="$HOME/.config/sops/age/keys.txt"
 
 # we change the socket location via ~/.ssh/config;
 # we need to update the env var to allow `ssh-add` to work
