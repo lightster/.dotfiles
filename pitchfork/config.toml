@@ -4,3 +4,9 @@
 # daemons resolve their tools and env from their own project's mise config.
 [settings.general]
 mise = true
+
+[settings.web]
+auto_start = true
+
+[settings.boot]
+executable = "/Users/lightster/.local/share/mise/installs/pitchfork/latest/pitchfork"
