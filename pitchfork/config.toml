@@ -1,5 +1,10 @@
 #:schema https://pitchfork.jdx.dev/schema.json
 
+# A supervisor started at login gets only the system PATH, which lacks mise and
+# docker.
+[env]
+PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+
 # The supervisor keeps the environment of whichever shell started it first, so
 # daemons resolve their tools and env from their own project's mise config.
 [settings.general]
