@@ -188,6 +188,8 @@
   },
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
+  "autoCompactEnabled": false,
+  "idleCompaction": false,
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true
