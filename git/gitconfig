@@ -1,6 +1,6 @@
 [user]
         name = Matt Light
-        signingkey = ~/.ssh/id_ed25519.pub
+        signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKLPbxjXHOGfB+p2V/hUVsLaqjb/ffugb8VixTluRMsi
 [core]
         editor = vim
         excludesfile = ~/.dotfiles/git/gitignore
@@ -51,7 +51,7 @@
 [gpg]
         format = ssh
 [gpg "ssh"]
-        allowedSignersFile = ~/.dotfiles/ssh/allowed_signers
+        program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 
 [include]
         path = ~/.dotfiles/git/config.d/personal.gitconfig
